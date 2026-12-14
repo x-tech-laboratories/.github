@@ -1,0 +1,23 @@
+name: Chore
+description: Maintenance with no change users see, such as a refactor, tests, CI or dependencies.
+labels: [chore]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs doing
+      description: The change and the part of the app it touches.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What it makes easier, safer or faster.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      placeholder: e.g. the old module is gone and its tests pass on the new one
