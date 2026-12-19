@@ -13,8 +13,10 @@
   <a href="https://matrix.to/#/#x-tech-laboratories:matrix.org">Matrix</a>
 </p>
 
-X-Tech Laboratories is an open source community for technology used in creative and beneficial
-ways. What we stand for, our projects and how to join in are on the
+X-Tech Laboratories is an experimental, AI-first platform and the free, self-hosted apps built on it.
+Each app is a web page served from your own machine, with desktop and Android apps that keep their
+own copy and sync with each other. It is one person's own toolkit, and anyone is welcome to use it.
+What we stand for and our projects are on the
 [website](https://x-tech-laboratories.github.io). Contributions made with AI tools are welcome; read
 the [contributing guide](https://github.com/x-tech-laboratories/.github/blob/main/CONTRIBUTING.md)
 and the [AI policy](https://github.com/x-tech-laboratories/.github/blob/main/AI_POLICY.md).
