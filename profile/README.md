@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/x-tech-laboratories/.github/main/branding/logo/x-tech-laboratories.svg" alt="X-Tech Laboratories" width="480">
 </p>
 
-<p align="center"><strong>Technology, used creatively, for the people who use it.</strong></p>
+<p align="center"><strong>Open source, self-hosted web apps that bring the best features into one ecosystem.</strong></p>
 
 <p align="center">
   <a href="https://x-tech-laboratories.github.io">Website</a> ·
