@@ -25,8 +25,8 @@ and you say how AI was involved in the pull request.
 2. Use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages, for example
    `fix(parser): handle empty input`.
 3. Fill in the pull request template, including the AI involvement section.
-4. Expect an automated AI review alongside human review. Treat its comments as suggestions; a
-   maintainer makes the final call.
+4. Where a repository has an AI review set up, it may comment on your pull request. Treat its comments as
+   suggestions; the maintainer makes the final call.
 
 ## Conduct
 
